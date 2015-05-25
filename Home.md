@@ -1,7 +1,13 @@
 #Marker based Robot Localisation wiki!
-Develop modules for Image Processing and apply them for    Marker based Robot Localisation and path planning
+Develop modules for Image Processing and apply them for **Marker based Robot Localisation and path planning**
 
-**Task List:**
+##Team Members
+-
+-
+##Mentors
+- Sanam Shakya
+
+##**Task List:**
 
 Tasks are divided into development of learning modules and apply them create the final marker based localisation in Fire Bird V. 
 
