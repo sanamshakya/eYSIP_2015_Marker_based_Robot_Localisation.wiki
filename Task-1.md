@@ -1,3 +1,7 @@
+<script type="text/javascript"
+   src="http://cdn.mathjax.org/mathjax/latest/MathJax.js">
+</script>
+
 # Task-1
 ```python
 import cv2
@@ -51,4 +55,8 @@ marker = np.zeros((gray.shape[0],gray.shape[1]),np.int32)
     3 & 4 & 5 & 6 & 7
   \end{bmatrix})
 
-$$a$$
+$$
+
+a
+
+$$
