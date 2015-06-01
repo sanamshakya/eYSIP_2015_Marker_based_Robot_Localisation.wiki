@@ -50,3 +50,5 @@ marker = np.zeros((gray.shape[0],gray.shape[1]),np.int32)
     1 & 2 & 3 & 4 & 5 \\
     3 & 4 & 5 & 6 & 7
   \end{bmatrix})
+
+$$a$$
